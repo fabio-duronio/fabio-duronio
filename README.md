@@ -1,6 +1,6 @@
 # Fabio Duronio
 
-Geologo in Abruzzo · cartografia geologica e strumenti open source
+Geologo in Abruzzo. Sviluppo strumenti open source per la cartografia geologica e le geoscienze applicate.
 
 <table>
 <tr>
@@ -8,27 +8,29 @@ Geologo in Abruzzo · cartografia geologica e strumenti open source
 
 ### Geologiaintasca
 
-Divulgazione delle geoscienze.
+Progetto di divulgazione delle geoscienze, attivo su [Facebook](https://www.facebook.com/profile.php?id=61565694163261) · [Instagram](https://www.instagram.com/geologiaintasca/) · [LinkedIn](https://www.linkedin.com/company/134943944).
 
-- Mappa della cartografia geologica italiana
-- Fogli CARG e 1:100.000, geologia ISPRA, geoportali regionali, Journal of Maps
-- Facebook · Instagram · LinkedIn
+**Mappa della cartografia geologica italiana**: una mappa web che riunisce in un solo posto:
+- i fogli CARG alla scala 1:50.000 e la Carta Geologica d'Italia alla scala 1:100.000;
+- i servizi di cartografia geologica di ISPRA;
+- i geoportali regionali;
+- le carte pubblicate su *Journal of Maps*.
 
-**[Apri la mappa](https://fabio-duronio.github.io/geologiaintasca/)** · [Codice](https://github.com/fabio-duronio/geologiaintasca)
+**[Apri la mappa](https://fabio-duronio.github.io/geologiaintasca/)** · [Codice sorgente](https://github.com/fabio-duronio/geologiaintasca)
 
 </td>
 <td width="50%" valign="top">
 
 ### GeoHub
 
-App geotecniche nel browser, per professionisti.
+Web app di calcolo per le geoscienze applicate, pensate per i professionisti. Funzionano nel browser e non serve installare nulla.
 
-- [SismaSite](https://fabio-duronio.github.io/geohub-sismasite/) · parametri sismici del sito, NTC 2018
-- [LiquiSite](https://fabio-duronio.github.io/geohub-liquisite/) · verifica a liquefazione da CPT, SPT e Vs
-- [SoilSite](https://fabio-duronio.github.io/geohub-soilsite/) · prove penetrometriche DP e CPT meccaniche
+- [SismaSite](https://fabio-duronio.github.io/geohub-sismasite/): parametri sismici di sito secondo le NTC 2018.
+- [LiquiSite](https://fabio-duronio.github.io/geohub-liquisite/): verifica alla liquefazione da prove CPT e SPT e da misure di Vs.
+- [SoilSite](https://fabio-duronio.github.io/geohub-soilsite/): elaborazione di prove penetrometriche dinamiche (DP) e statiche con punta meccanica (CPT).
 
 </td>
 </tr>
 </table>
 
-Licenze: codice AGPL-3.0 · dati della mappa di Geologiaintasca CC BY 4.0
+Il codice è distribuito con licenza AGPL-3.0. I dati della mappa di Geologiaintasca sono distribuiti con licenza CC BY 4.0.
