@@ -27,8 +27,6 @@ App geotecniche nel browser, per professionisti.
 - [LiquiSite](https://fabio-duronio.github.io/geohub-liquisite/) · verifica a liquefazione da CPT, SPT e Vs
 - [SoilSite](https://fabio-duronio.github.io/geohub-soilsite/) · prove penetrometriche DP e CPT meccaniche
 
-**[Vai a GeoHub](https://fabio-duronio.github.io/geohub/)**
-
 </td>
 </tr>
 </table>
