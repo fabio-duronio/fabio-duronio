@@ -11,10 +11,10 @@ Geologo in Abruzzo. Sviluppo strumenti open source per la cartografia geologica 
 Progetto di divulgazione delle geoscienze, attivo su [Facebook](https://www.facebook.com/profile.php?id=61565694163261) · [Instagram](https://www.instagram.com/geologiaintasca/) · [LinkedIn](https://www.linkedin.com/company/134943944).
 
 **Mappa della cartografia geologica italiana**: una mappa web che riunisce in un solo posto:
-- i fogli CARG alla scala 1:50.000 e la Carta Geologica d'Italia alla scala 1:100.000;
-- i servizi di cartografia geologica di ISPRA;
+- i quadri d'unione dei fogli CARG 1:50.000, con lo stato di realizzazione aggiornato ogni mese, e della Carta Geologica d'Italia 1:100.000;
+- la geologia ISPRA (CARG 1:25.000 e Carta Geologica 1:100.000) visualizzata in mappa e interrogabile al clic;
 - i geoportali regionali;
-- le carte pubblicate su *Journal of Maps*.
+- le carte allegate ad articoli su *Journal of Maps* e su altre riviste.
 
 **[Apri la mappa](https://fabio-duronio.github.io/geologiaintasca/)** · [Codice sorgente](https://github.com/fabio-duronio/geologiaintasca)
 
