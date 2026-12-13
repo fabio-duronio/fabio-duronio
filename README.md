@@ -8,7 +8,7 @@ Geologo in Abruzzo · cartografia geologica e strumenti open source
 
 ### Geologiaintasca
 
-Divulgazione delle geoscienze in italiano.
+Divulgazione delle geoscienze.
 
 - Mappa della cartografia geologica italiana
 - Fogli CARG e 1:100.000, geologia ISPRA, geoportali regionali, Journal of Maps
