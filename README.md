@@ -26,7 +26,7 @@ Progetto di divulgazione delle geoscienze, attivo su [Facebook](https://www.face
 Web app di calcolo per le geoscienze applicate, pensate per i professionisti. Funzionano nel browser e non serve installare nulla.
 
 - [SismaSite](https://fabio-duronio.github.io/geohub-sismasite/): parametri sismici di sito secondo le NTC 2018.
-- [LiquiSite](https://fabio-duronio.github.io/geohub-liquisite/): verifica alla liquefazione da prove CPT e SPT e da misure di Vs.
+- [LiquiSite](https://fabio-duronio.github.io/geohub-liquisite/): verifica alla liquefazione secondo le NTC 2018 da prove CPT e SPT, con le misure di Vs come confronto.
 - [SoilSite](https://fabio-duronio.github.io/geohub-soilsite/): elaborazione di prove penetrometriche dinamiche (DP) e statiche con punta meccanica (CPT).
 
 </td>
